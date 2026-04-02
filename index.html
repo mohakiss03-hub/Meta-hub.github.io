@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KingMeta Game 🎮</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Écran d'accueil -->
+<div id="welcomeScreen">
+  <h1>🎮 Bienvenue dans KingMeta Games !</h1>
+  <div class="rules-card">
+    <h2>Règles du jeu</h2>
+    <ul>
+      <li>Chaque manche dure 45 secondes ⏱️</li>
+      <li>Réponds avec des mots commençant par la lettre donnée</li>
+      <li>Catégories : Pays, Métier, Animal, Voiture</li>
+      <li>Chaque réponse correcte = 10 points ⭐</li>
+      <li>Il y a 10 manches au total</li>
+    </ul>
+  </div>
+  <button id="startBtn">▶️ Commencer le jeu</button>
+</div>
+
+  <div class="container">
+
+    <h1>🎮 KingMeta Game</h1>
+
+    <!-- Infos lettre, temps et score -->
+   <div class="info">
+  <span>Lettre: <b id="lettre">A</b></span>
+  <span>⏱️ <b id="temps">45</b>s</span>
+  <span>⭐ <b id="score">0</b></span>
+  <span>Manche: <b id="currentManche">1</b>/10</span>
+</div>
+
+    <!-- Champs de saisie -->
+    <input id="pays" placeholder="🌍 Pays">
+    <input id="metier" placeholder="💼 Métier">
+    <input id="animal" placeholder="🐾 Animal">
+    <input id="voiture" placeholder="🚗 Voiture">
+
+    <!-- Boutons -->
+    <button onclick="valider()">Valider</button>
+    <button onclick="nouvellePartie()">Nouvelle manche</button>
+
+  </div>
+
+  <!-- Script JS -->
+  <script src="script.js"></script>
+</body>
+</html>
